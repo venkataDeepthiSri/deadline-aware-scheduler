@@ -1,0 +1,15 @@
+
+{
+  "tasks": [
+    {"id": "T1", "time": 5},
+    {"id": "T2", "time": 3},
+    {"id": "T3", "time": 4},
+    {"id": "T4", "time": 2}
+  ],
+  "dependencies": [
+    ["T1", "T2"],
+    ["T1", "T3"],
+    ["T2", "T4"]
+  ],
+  "deadline": 12
+}
